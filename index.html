@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>AI Nama Brand dan Slogan UMKM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f3fb; --surface:#ffffff; --surface2:#eceafd; --ink:#191633; --muted:#5d5980;
+    --line:#ddd9f2; --brand:#5b3df0; --brand2:#8b5cf6; --accent:#ff6b4a; --accent-ink:#fff;
+    --ok:#0e9f6e; --chip:#efecff; --shadow:0 18px 44px rgba(60,40,160,.13);
+    --grad:linear-gradient(120deg,#5b3df0 0%,#8b5cf6 52%,#ff6b4a 115%);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#100e22; --surface:#1a1733; --surface2:#241f47; --ink:#f1efff; --muted:#a49fd0;
+      --line:#322b5e; --brand:#9d7bff; --brand2:#b79cff; --accent:#ff8563;
+      --chip:#282152; --shadow:0 18px 44px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  button,input,select,textarea{font:inherit}
+  button{cursor:pointer}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 18px 64px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;border-radius:0 0 34px 34px;background:var(--grad);color:#fff;
+    padding:44px 0 40px;margin-bottom:26px}
+  .hero::after{content:"Aa";position:absolute;right:-14px;bottom:-72px;font-family:Sora,sans-serif;
+    font-weight:800;font-size:250px;line-height:1;opacity:.14;pointer-events:none}
+  .hero .wrap{padding-bottom:0;position:relative;z-index:1}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700}
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:#7dffc4}
+  h1{font-family:Sora,sans-serif;font-size:clamp(30px,5.4vw,52px);line-height:1.08;margin:16px 0 12px;max-width:680px}
+  .hero p{margin:0;max-width:600px;font-size:16.5px;line-height:1.6;color:rgba(255,255,255,.92)}
+  .honest{margin-top:18px;display:inline-block;background:rgba(20,12,60,.32);border:1px solid rgba(255,255,255,.28);
+    border-radius:12px;padding:9px 14px;font-size:13px;line-height:1.5;max-width:640px}
+
+  /* ---------- layout ---------- */
+  .grid{display:grid;grid-template-columns:400px 1fr;gap:22px;align-items:start}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+  .panel{padding:24px;position:sticky;top:16px}
+  @media(max-width:900px){.panel{position:static}}
+  .panel h2{font-family:Sora,sans-serif;font-size:20px;margin:0 0 4px}
+  .panel .sub{color:var(--muted);font-size:14px;margin:0 0 18px;line-height:1.55}
+  label{display:block;font-weight:700;font-size:13.5px;margin:16px 0 7px}
+  label .opt{color:var(--muted);font-weight:500}
+  input[type=text],select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:13px;
+    background:var(--bg);color:var(--ink);min-height:48px;outline:none;transition:border-color .15s}
+  input[type=text]:focus,select:focus,textarea:focus{border-color:var(--brand)}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.5}
+  .presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .preset{border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;
+    padding:9px 14px;font-size:13px;font-weight:700;min-height:40px}
+  .preset:hover{border-color:var(--brand)}
+  .styles{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .style-btn{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;
+    padding:11px 12px;text-align:left;min-height:56px}
+  .style-btn b{display:block;font-size:14px}
+  .style-btn span{font-size:12px;color:var(--muted)}
+  .style-btn[aria-pressed=true]{border-color:var(--brand);background:var(--chip);box-shadow:inset 0 0 0 1px var(--brand)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:460px){.row2{grid-template-columns:1fr}}
+  .generate{width:100%;margin-top:22px;border:0;border-radius:16px;padding:16px;min-height:56px;
+    background:var(--grad);color:#fff;font-family:Sora,sans-serif;font-weight:800;font-size:16.5px;
+    box-shadow:0 12px 26px rgba(91,61,240,.35)}
+  .generate:active{transform:translateY(1px)}
+  .err{display:none;margin-top:12px;background:#ffe9e4;color:#9a2b12;border:1px solid #ffc4b3;
+    border-radius:12px;padding:11px 14px;font-size:13.5px;line-height:1.5}
+  @media (prefers-color-scheme: dark){.err{background:#3d1d16;color:#ffb59f;border-color:#6e3524}}
+  .err.show{display:block}
+
+  /* ---------- results ---------- */
+  .results-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:2px 0 16px}
+  .results-head h2{font-family:Sora,sans-serif;font-size:22px;margin:0;flex:1;min-width:180px}
+  .results-head .count{color:var(--muted);font-size:13.5px;font-weight:600}
+  .btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;
+    padding:10px 15px;font-weight:700;font-size:13.5px;min-height:44px;display:inline-flex;align-items:center;gap:7px}
+  .btn:hover{border-color:var(--brand)}
+  .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.cards{grid-template-columns:1fr}}
+  .name-card{padding:22px;display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden}
+  .name-card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--grad)}
+  .name-card .tag{align-self:flex-start;background:var(--chip);color:var(--brand);font-size:11.5px;
+    font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+  @media (prefers-color-scheme: dark){.name-card .tag{color:var(--brand2)}}
+  .name-card h3{font-family:Sora,sans-serif;font-size:27px;margin:2px 0 0;line-height:1.15;word-break:break-word}
+  .slogan{font-size:15.5px;line-height:1.55;color:var(--ink);margin:0;font-weight:600}
+  .slogan::before{content:"“"}.slogan::after{content:"”"}
+  .why{font-size:13.5px;color:var(--muted);line-height:1.6;margin:0;flex:1}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--muted);font-weight:600}
+  .meta span{background:var(--bg);border:1px solid var(--line);padding:4px 9px;border-radius:999px}
+  .card-actions{display:flex;gap:9px;margin-top:8px}
+  .card-actions .btn{flex:1;justify-content:center}
+  .fav[aria-pressed=true]{background:#fff1ec;border-color:var(--accent);color:#c23c17}
+  @media (prefers-color-scheme: dark){.fav[aria-pressed=true]{background:#3d2119;color:#ffb59f}}
+  .empty{padding:44px 26px;text-align:center;color:var(--muted);line-height:1.65}
+  .empty .big{font-family:Sora,sans-serif;font-size:40px;color:var(--brand);display:block;margin-bottom:8px}
+
+  /* ---------- favorites & tips ---------- */
+  section.block{margin-top:34px}
+  section.block>h2{font-family:Sora,sans-serif;font-size:22px;margin:0 0 6px}
+  section.block>.sub{color:var(--muted);margin:0 0 16px;font-size:14.5px;line-height:1.6}
+  .fav-list{display:grid;gap:12px}
+  .fav-item{padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .fav-item .grow{flex:1;min-width:220px}
+  .fav-item b{font-family:Sora,sans-serif;font-size:19px;display:block}
+  .fav-item span{color:var(--muted);font-size:14px}
+  .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:820px){.tips{grid-template-columns:1fr}}
+  .tip{padding:20px}
+  .tip .num{width:34px;height:34px;border-radius:11px;background:var(--grad);color:#fff;font-family:Sora,sans-serif;
+    font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+  .tip h3{margin:0 0 7px;font-size:16px;font-family:Sora,sans-serif}
+  .tip p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+  footer{margin-top:44px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.7}
+  .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,80px);background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:14px;
+    font-weight:700;font-size:14px;box-shadow:var(--shadow);transition:transform .25s;z-index:50;max-width:92vw;text-align:center}
+  .toast.show{transform:translate(-50%,0)}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span> Web AI untuk UMKM</span>
+    <h1>Nama Brand &amp; Slogan yang Langsung Nempel di Kepala</h1>
+    <p>Ceritakan usaha kamu, pilih gayanya, lalu dapatkan belasan variasi nama brand lengkap dengan slogan dan alasan di baliknya. Tandai favoritmu, salin, atau unduh sebagai teks.</p>
+    <div class="honest">Transparan: ini <b>generator kreatif berbasis template cerdas</b> yang berjalan 100% di browser kamu — bukan API AI eksternal. Hasilnya berubah mengikuti jenis usaha, kata kunci, gaya, dan target yang kamu isi.</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+
+    <!-- ===== form ===== -->
+    <form class="card panel" id="form" novalidate>
+      <h2>Ceritakan Usahamu</h2>
+      <p class="sub">Makin spesifik kata kuncinya, makin khas nama yang dihasilkan.</p>
+
+      <label style="margin-top:0">Contoh cepat</label>
+      <div class="presets" id="presets"></div>
+
+      <label for="usaha">Jenis usaha</label>
+      <input type="text" id="usaha" placeholder="cth: kedai kopi, dessert box, barbershop" autocomplete="off">
+
+      <label for="kata">Kata kunci <span class="opt">(pisahkan dengan koma)</span></label>
+      <input type="text" id="kata" placeholder="cth: senja, arabika, santai" autocomplete="off">
+      <div class="hint">Nama pemilik, bahan unggulan, suasana, atau kata favorit — semua bisa jadi bahan nama.</div>
+
+      <label>Gaya brand</label>
+      <div class="styles" id="styles" role="group" aria-label="Gaya brand"></div>
+
+      <div class="row2">
+        <div>
+          <label for="target">Target pelanggan</label>
+          <select id="target">
+            <option value="semua kalangan">Semua kalangan</option>
+            <option value="anak muda">Anak muda / Gen Z</option>
+            <option value="keluarga">Keluarga</option>
+            <option value="pekerja kantoran">Pekerja kantoran</option>
+            <option value="ibu rumah tangga">Ibu rumah tangga</option>
+            <option value="mahasiswa">Mahasiswa</option>
+            <option value="pebisnis">Pebisnis / profesional</option>
+          </select>
+        </div>
+        <div>
+          <label for="kota">Kota / daerah <span class="opt">(opsional)</span></label>
+          <input type="text" id="kota" placeholder="cth: Semarang" autocomplete="off">
+        </div>
+      </div>
+
+      <label for="jumlah">Jumlah variasi: <span id="jumlahVal">12</span> nama</label>
+      <input type="range" id="jumlah" min="6" max="18" step="2" value="12" style="width:100%;min-height:40px;accent-color:var(--brand)">
+
+      <button type="submit" class="generate" id="genBtn">✦ Buat Nama &amp; Slogan</button>
+      <div class="err" id="err" role="alert"></div>
+    </form>
+
+    <!-- ===== results ===== -->
+    <div>
+      <div class="results-head">
+        <h2 id="resTitle">Hasil untukmu</h2>
+        <span class="count" id="resCount"></span>
+        <button type="button" class="btn" id="againBtn">↻ Variasi Lain</button>
+        <button type="button" class="btn" id="dlAllBtn">⬇ Unduh Semua</button>
+      </div>
+      <div class="cards" id="cards"></div>
+      <div class="card empty" id="empty" hidden>
+        <span class="big">Aa</span>
+        Belum ada hasil. Isi jenis usaha dan kata kunci di sebelah kiri,<br>lalu tekan <b>Buat Nama &amp; Slogan</b>.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== favorites ===== -->
+  <section class="block" id="favSection">
+    <h2>Favorit Kamu <span id="favCount" style="color:var(--accent)"></span></h2>
+    <p class="sub">Nama yang kamu tandai ♥ terkumpul di sini selama halaman ini dibuka. Salin semuanya atau unduh sebagai file teks untuk dibahas bareng tim.</p>
+    <div class="fav-list" id="favList"></div>
+    <div class="card empty" id="favEmpty" style="padding:30px 22px">Belum ada favorit. Tekan tombol <b>♥ Favorit</b> pada nama yang kamu suka.</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px" id="favActions" hidden>
+      <button type="button" class="btn primary" id="copyFavBtn">Salin Semua Favorit</button>
+      <button type="button" class="btn" id="dlFavBtn">⬇ Unduh Favorit (.txt)</button>
+      <button type="button" class="btn" id="clearFavBtn">Kosongkan Favorit</button>
+    </div>
+  </section>
+
+  <!-- ===== tips ===== -->
+  <section class="block">
+    <h2>Sebelum Dipakai, Cek Dulu</h2>
+    <p class="sub">Nama yang bagus juga harus aman dipakai. Tiga cek cepat ini menyelamatkanmu dari ganti nama di tengah jalan.</p>
+    <div class="tips">
+      <div class="card tip"><div class="num">1</div><h3>Cek merek dagang</h3>
+        <p>Telusuri nama pilihanmu di Pangkalan Data Kekayaan Intelektual (PDKI) Kemenkumham. Kalau sudah terdaftar di kelas usaha yang sama, pilih variasi lain.</p></div>
+      <div class="card tip"><div class="num">2</div><h3>Cek username &amp; domain</h3>
+        <p>Pastikan nama yang sama tersedia di Instagram, TikTok, Shopee/Tokopedia, dan sebagai domain .id atau .com. Konsistensi nama bikin brand gampang ditemukan.</p></div>
+      <div class="card tip"><div class="num">3</div><h3>Uji ucap &amp; ingat</h3>
+        <p>Sebutkan namanya sekali ke teman, lalu tanya besoknya. Kalau dia masih ingat dan tidak salah eja saat mengetiknya, nama itu lolos uji terpenting.</p></div>
+    </div>
+  </section>
+
+  <footer>Generator Nama Brand &amp; Slogan UMKM — dibuat untuk membantu usaha kecil menemukan identitasnya.<br>Hasil bersifat usulan kreatif; keputusan akhir dan pengecekan legalitas ada di tangan pemilik usaha.</footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+
+/* ---------------- data gaya ---------------- */
+var STYLES={
+  modern:{label:"Modern",desc:"Singkat, segar, kekinian",
+    suffix:["Hub","Lab","Space","Studio","Works","Nest","Point","Box","Co","ID"],
+    prefix:["Nusa","Kala","Ruang","Titik","Satu","Arus","Laju","Pijar"],
+    words:["Nova","Axis","Vibe","Loop","Pulse","Kala","Runa","Zena","Vira","Nexa"],
+    slogans:["{Usaha} kekinian, rasa tetap juara.","Dibuat untuk {target} yang tahu maunya apa.","Simpel, cepat, dan selalu bikin balik lagi.","{Usaha} naik kelas, harga tetap bersahabat.","Pengalaman baru di setiap kunjungan."]},
+  elegan:{label:"Elegan",desc:"Anggun & berkelas",
+    suffix:["Atelier","Maison","Gallery","Signature","Collection","House","Boutique"],
+    prefix:["Aurelia","Kirana","Laras","Sekar","Ratna","Dewi","Candra","Puspita"],
+    words:["Aurelia","Kirana","Larasati","Sekar","Ratna","Candra","Arunika","Prameswari"],
+    slogans:["Keanggunan dalam setiap detail {usaha}.","Untuk {target} yang menghargai kualitas sejati.","Sentuhan klasik, kesan tak terlupakan.","Diracik dengan cinta, disajikan dengan bangga.","Kemewahan yang terasa dekat."]},
+  playful:{label:"Ceria",desc:"Lucu & mudah diingat",
+    suffix:["Gemoy","Ceria","Happy","Fun","Ku","Yuk","Asik","Mantul"],
+    prefix:["Si","Mbak","Mas","Kak","Om","Tante","Bang","Neng"],
+    words:["Gemoy","Ceria","Bungah","Riang","Senang","Gembira","Asik","Mantap"],
+    slogans:["Sekali coba, auto senyum-senyum sendiri!","{Usaha} paling seru buat {target}.","Bikin hari kamu makin ceria, janji!","Enaknya kebangetan, harganya bersahabat.","Mampir sebentar, betah selamanya."]},
+  lokal:{label:"Lokal Nusantara",desc:"Hangat & membumi",
+    suffix:["Nusantara","Sari","Wira","Jaya","Makmur","Sentosa","Lestari","Berkah"],
+    prefix:["Dapur","Warung","Rumah","Sumber","Bumi","Sawah","Kampung","Pondok"],
+    words:["Sari","Wira","Laras","Sekar","Bima","Aruna","Bayu","Tirta","Mega","Intan"],
+    slogans:["Cita rasa nusantara, kebanggaan {kota}.","Dari hati untuk {target} Indonesia.","Tradisi dijaga, rasa tak pernah berubah.","{Usaha} rumahan dengan rasa bintang lima.","Warisan rasa, disajikan sepenuh hati."]},
+  premium:{label:"Premium",desc:"Eksklusif & percaya diri",
+    suffix:["Prime","Elite","Royal","Grand","Prestige","Select","Gold","Crown"],
+    prefix:["Royal","Grand","Prima","Agung","Mahkota","Permata","Utama","Perdana"],
+    words:["Prime","Royal","Regal","Majesty","Sovereign","Imperial","Noble","Crown"],
+    slogans:["Standar tertinggi untuk {target} berkelas.","Kualitas tanpa kompromi, sejak hari pertama.","{Usaha} premium yang layak kamu banggakan.","Detail kecil, kesan yang besar.","Karena yang terbaik tidak pernah kebetulan."]},
+  minimalis:{label:"Minimalis",desc:"Bersih & satu kata",
+    suffix:[".","& Co","Studio","—","/id"],
+    prefix:["Satu","Dua","Tiga","Sela","Jeda","Reda","Tepi","Arah"],
+    words:["Sela","Jeda","Reda","Tepi","Arah","Satu","Diam","Lini","Rona","Saji"],
+    slogans:["Sedikit, tapi berarti.","{Usaha} tanpa ribet.","Cukup. Enak. Selesai.","Dibuat pelan, dinikmati tenang.","Sederhana itu mewah."]}
+};
+var PRESETS=[
+ {label:"☕ Kedai Kopi",usaha:"kedai kopi",kata:"senja, arabika, santai",gaya:"modern",target:"anak muda",kota:"Semarang"},
+ {label:"🍰 Dessert",usaha:"dessert & cake",kata:"lumer, manis, lembut",gaya:"playful",target:"anak muda",kota:""},
+ {label:"💈 Barbershop",usaha:"barbershop",kata:"rapi, gaya, percaya diri",gaya:"modern",target:"pekerja kantoran",kota:""},
+ {label:"🧺 Laundry",usaha:"laundry kiloan",kata:"bersih, wangi, cepat",gaya:"playful",target:"mahasiswa",kota:""},
+ {label:"👗 Fashion",usaha:"fashion muslimah",kata:"anggun, syari, nyaman",gaya:"elegan",target:"ibu rumah tangga",kota:""},
+ {label:"✨ Skincare",usaha:"skincare lokal",kata:"glowing, alami, sehat",gaya:"premium",target:"semua kalangan",kota:""},
+ {label:"🍜 Kuliner",usaha:"warung makan",kata:"pedas, gurih, rumahan",gaya:"lokal",target:"keluarga",kota:"Yogyakarta"}
+];
+
+/* ---------------- util ---------------- */
+function cap(s){return s?s.charAt(0).toUpperCase()+s.slice(1):s}
+function titleCase(s){return s.split(/\s+/).map(function(w){return w?cap(w.toLowerCase()):w}).join(" ")}
+function clean(s){return (s||"").trim().replace(/\s+/g," ")}
+function shuffle(a,rng){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rng()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function pick(a,rng){return a[Math.floor(rng()*a.length)]}
+function mulberry(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function syllables(w){var m=w.toLowerCase().match(/[^aeiou]*[aeiou]+(?:[^aeiou](?![aeiou]))?/g);return m&&m.length?m:[w.toLowerCase()]}
+function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600)}
+function copyText(text,msg){
+  function done(){toast(msg||"Berhasil disalin ✓")}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback()})}
+  else fallback();
+  function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){toast("Gagal menyalin — salin manual ya")}document.body.removeChild(ta)}
+}
+function download(name,text){
+  var blob=new Blob([text],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400);
+}
+
+/* ---------------- mesin generator ---------------- */
+var state={gaya:"modern",results:[],favorites:{},seed:Date.now()%100000};
+
+function buildNames(usaha,keywords,gaya,target,kota,count,seed){
+  var rng=mulberry(seed),S=STYLES[gaya];
+  var usahaWords=usaha.split(/\s+/).filter(Boolean);
+  var usahaShort=titleCase(usahaWords.slice(-2).join(" "));
+  var usahaTitle=titleCase(usaha);
+  var keys=keywords.length?keywords:usahaWords;
+  var pool=[],seen={};
+  function add(name,why,tag){
+    name=clean(name).replace(/\s+([.&/—-])/g,"$1").trim();
+    if(!name||name.length<3)return;
+    var k=name.toLowerCase();if(seen[k])return;seen[k]=1;
+    pool.push({name:name,why:why,tag:tag});
+  }
+  var K=keys.map(titleCase), kFirst=K[0];
+  // 1) kata kunci + akhiran gaya
+  shuffle(S.suffix,rng).forEach(function(suf,i){
+    var k=K[i%K.length];
+    add(k+" "+suf,"Menggabungkan kata kunci “"+k.toLowerCase()+"” dengan akhiran khas gaya "+S.label.toLowerCase()+", sehingga langsung terasa karakternya.","Kata kunci + gaya");
+  });
+  // 2) awalan gaya + kata kunci
+  shuffle(S.prefix,rng).forEach(function(pre,i){
+    var k=K[(i+1)%K.length];
+    add(pre+" "+k,"Awalan “"+pre+"” memberi kesan "+S.desc.toLowerCase()+", dipadukan dengan kata kunci “"+k.toLowerCase()+"” yang jadi ciri usahamu.","Awalan khas");
+  });
+  // 3) kata kunci + jenis usaha
+  K.forEach(function(k){add(k+" "+usahaShort,"Paling jelas dan mudah dicari: kata kunci “"+k.toLowerCase()+"” langsung diikuti jenis usahanya.","Jelas & deskriptif")});
+  add(usahaTitle+" "+kFirst,"Menonjolkan jenis usaha di depan, dengan kata kunci sebagai pembeda dari pesaing.","Jelas & deskriptif");
+  // 4) gabungan dua kata kunci (portmanteau)
+  if(keys.length>=2){
+    for(var i=0;i<keys.length;i++)for(var j=0;j<keys.length;j++){if(i===j)continue;
+      var a=syllables(keys[i]),b=syllables(keys[j]);
+      var blend=cap(a.slice(0,Math.ceil(a.length/2)).join("")+b.slice(Math.floor(b.length/2)).join(""));
+      add(blend,"Gabungan bunyi “"+keys[i]+"” dan “"+keys[j]+"” — unik, pendek, dan peluangnya besar belum dipakai orang lain.","Gabungan kata");
+      var blend2=cap(a[0]+b[b.length-1]);
+      add(blend2,"Singkatan bunyi dari “"+keys[i]+"” + “"+keys[j]+"”. Satu kata, gampang diucapkan dan diingat.","Gabungan kata");
+    }
+  }
+  // 5) kata khas gaya + kata kunci / usaha
+  shuffle(S.words,rng).forEach(function(w,i){
+    if(i%2===0)add(w+" "+K[i%K.length],"Kata “"+w+"” membawa nuansa "+S.label.toLowerCase()+" yang kuat, diimbangi kata kunci usahamu.","Nuansa "+S.label);
+    else add(w+" "+usahaShort,"“"+w+"” memberi identitas "+S.desc.toLowerCase()+" pada "+usaha.toLowerCase()+" kamu.","Nuansa "+S.label);
+  });
+  // 6) kota sebagai identitas
+  if(kota){
+    add(kFirst+" "+titleCase(kota),"Mengikat brand ke "+titleCase(kota)+" — kuat untuk pasar lokal dan mudah ditemukan di pencarian peta.","Identitas kota");
+    add(titleCase(kota)+" "+usahaShort,"Nama kota di depan membuat pelanggan "+titleCase(kota)+" merasa ini brand milik mereka.","Identitas kota");
+  }
+  // 7) kata kunci + kata kunci
+  if(K.length>=2)add(K[0]+" & "+K[1],"Dua kata kunci terkuatmu disandingkan — terasa personal, seperti nama pendirinya.","Dua kata kunci");
+  if(K.length>=2)add(K[1]+" "+K[0],"Urutan terbalik dari dua kata kuncimu; bunyinya beda, maknanya tetap sama kuat.","Dua kata kunci");
+  // 8) bentuk posesif / akrab
+  add(kFirst+"ku "+usahaShort,"Akhiran “-ku” membuat pelanggan merasa brand ini milik mereka sendiri.","Akrab & personal");
+  add("Rumah "+kFirst,"Kata “Rumah” memberi rasa hangat dan tempat pulang — cocok untuk pelanggan setia.","Akrab & personal");
+
+  pool=shuffle(pool,rng);
+  // jaga keragaman tag: ambil bergantian
+  var picked=[],usedTag={};
+  pool.forEach(function(p){if(picked.length<count&&!usedTag[p.tag]){picked.push(p);usedTag[p.tag]=1}});
+  pool.forEach(function(p){if(picked.length<count&&picked.indexOf(p)===-1)picked.push(p)});
+
+  var slogans=shuffle(S.slogans,rng);
+  return picked.map(function(p,i){
+    var tpl=slogans[i%slogans.length];
+    var slogan=tpl.replace(/\{Usaha\}/g,usahaTitle).replace(/\{usaha\}/g,usaha.toLowerCase())
+      .replace(/\{target\}/g,target).replace(/\{kota\}/g,kota?titleCase(kota):"Indonesia");
+    var letters=p.name.replace(/[^A-Za-z]/g,"").length;
+    var words=p.name.split(/\s+/).length;
+    return {name:p.name,slogan:slogan,why:p.why,tag:p.tag,
+      meta:[letters+" huruf",words+" kata",letters<=12?"Mudah diingat":"Deskriptif"]};
+  });
+}
+
+/* ---------------- render ---------------- */
+function favKey(r){return r.name.toLowerCase()}
+function render(){
+  var cards=$("cards");cards.innerHTML="";
+  $("empty").hidden=state.results.length>0;
+  $("resCount").textContent=state.results.length?state.results.length+" variasi · gaya "+STYLES[state.gaya].label:"";
+  state.results.forEach(function(r){
+    var isFav=!!state.favorites[favKey(r)];
+    var el=document.createElement("article");el.className="card name-card";
+    el.innerHTML='<span class="tag"></span><h3></h3><p class="slogan"></p><p class="why"></p>'+
+      '<div class="meta"></div><div class="card-actions">'+
+      '<button type="button" class="btn fav" aria-pressed="'+isFav+'">'+(isFav?"♥ Favorit":"♡ Favorit")+'</button>'+
+      '<button type="button" class="btn copy">Salin</button></div>';
+    el.querySelector(".tag").textContent=r.tag;
+    el.querySelector("h3").textContent=r.name;
+    el.querySelector(".slogan").textContent=r.slogan;
+    el.querySelector(".why").textContent=r.why;
+    var meta=el.querySelector(".meta");
+    r.meta.forEach(function(m){var s=document.createElement("span");s.textContent=m;meta.appendChild(s)});
+    el.querySelector(".fav").addEventListener("click",function(){
+      if(state.favorites[favKey(r)]){delete state.favorites[favKey(r)];toast("Dihapus dari favorit")}
+      else{state.favorites[favKey(r)]=r;toast("“"+r.name+"” masuk favorit ♥")}
+      render();
+    });
+    el.querySelector(".copy").addEventListener("click",function(){
+      copyText(r.name+" — "+r.slogan,"Nama & slogan disalin ✓");
+    });
+    cards.appendChild(el);
+  });
+  renderFavs();
+}
+function renderFavs(){
+  var list=Object.keys(state.favorites).map(function(k){return state.favorites[k]});
+  $("favCount").textContent=list.length?"("+list.length+")":"";
+  $("favEmpty").style.display=list.length?"none":"";
+  $("favActions").hidden=!list.length;
+  var box=$("favList");box.innerHTML="";
+  list.forEach(function(r){
+    var el=document.createElement("div");el.className="card fav-item";
+    el.innerHTML='<div class="grow"><b></b><span></span></div>'+
+      '<button type="button" class="btn copy">Salin</button>'+
+      '<button type="button" class="btn remove" aria-label="Hapus dari favorit">✕</button>';
+    el.querySelector("b").textContent=r.name;
+    el.querySelector("span").textContent="“"+r.slogan+"”";
+    el.querySelector(".copy").addEventListener("click",function(){copyText(r.name+" — "+r.slogan,"Disalin ✓")});
+    el.querySelector(".remove").addEventListener("click",function(){delete state.favorites[favKey(r)];render()});
+    box.appendChild(el);
+  });
+}
+function asText(list,title){
+  var lines=[title,"Dibuat "+new Date().toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}),""];
+  list.forEach(function(r,i){lines.push((i+1)+". "+r.name);lines.push("   Slogan: "+r.slogan);lines.push("   Alasan: "+r.why);lines.push("")});
+  lines.push("Catatan: cek ketersediaan merek dagang (PDKI), username media sosial, dan domain sebelum memakai nama ini.");
+  return lines.join("\n");
+}
+
+/* ---------------- aksi ---------------- */
+function generate(newSeed){
+  var usaha=clean($("usaha").value), kataRaw=$("kata").value, kota=clean($("kota").value);
+  var err=$("err");
+  if(!usaha){err.textContent="Isi dulu jenis usahanya ya — misalnya “kedai kopi” atau “laundry kiloan”. Dari situ nama-namanya dibangun.";err.classList.add("show");$("usaha").focus();return false}
+  err.classList.remove("show");
+  var keywords=kataRaw.split(",").map(clean).filter(Boolean).slice(0,5);
+  if(newSeed)state.seed=(state.seed*9301+49297)%233280+Math.floor(Math.random()*9999);
+  state.results=buildNames(usaha,keywords,state.gaya,$("target").value,kota,parseInt($("jumlah").value,10),state.seed);
+  $("resTitle").textContent="Hasil untuk "+titleCase(usaha);
+  render();
+  return true;
+}
+$("form").addEventListener("submit",function(e){e.preventDefault();if(generate(true)){$("resTitle").scrollIntoView({behavior:"smooth",block:"start"})}});
+$("againBtn").addEventListener("click",function(){if(generate(true))toast("Variasi baru dibuat ↻")});
+$("dlAllBtn").addEventListener("click",function(){
+  if(!state.results.length){toast("Belum ada hasil untuk diunduh");return}
+  download("nama-brand-slogan.txt",asText(state.results,"Usulan Nama Brand & Slogan — "+clean($("usaha").value)));
+  toast("File teks diunduh ⬇");
+});
+$("copyFavBtn").addEventListener("click",function(){
+  var list=Object.keys(state.favorites).map(function(k){return state.favorites[k]});
+  copyText(list.map(function(r){return r.name+" — "+r.slogan}).join("\n"),list.length+" favorit disalin ✓");
+});
+$("dlFavBtn").addEventListener("click",function(){
+  var list=Object.keys(state.favorites).map(function(k){return state.favorites[k]});
+  download("favorit-nama-brand.txt",asText(list,"Favorit Nama Brand & Slogan"));toast("Favorit diunduh ⬇");
+});
+$("clearFavBtn").addEventListener("click",function(){state.favorites={};render();toast("Favorit dikosongkan")});
+$("jumlah").addEventListener("input",function(){$("jumlahVal").textContent=this.value});
+
+/* gaya buttons */
+var stylesBox=$("styles");
+Object.keys(STYLES).forEach(function(key){
+  var b=document.createElement("button");b.type="button";b.className="style-btn";
+  b.setAttribute("aria-pressed",key===state.gaya?"true":"false");
+  b.innerHTML="<b></b><span></span>";
+  b.querySelector("b").textContent=STYLES[key].label;
+  b.querySelector("span").textContent=STYLES[key].desc;
+  b.addEventListener("click",function(){
+    state.gaya=key;
+    stylesBox.querySelectorAll(".style-btn").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    b.setAttribute("aria-pressed","true");
+    if(clean($("usaha").value))generate(false);
+  });
+  stylesBox.appendChild(b);
+});
+function setStyle(key){
+  state.gaya=key;
+  var btns=stylesBox.querySelectorAll(".style-btn"),keys=Object.keys(STYLES);
+  btns.forEach(function(x,i){x.setAttribute("aria-pressed",keys[i]===key?"true":"false")});
+}
+
+/* presets */
+var presetsBox=$("presets");
+PRESETS.forEach(function(p){
+  var b=document.createElement("button");b.type="button";b.className="preset";b.textContent=p.label;
+  b.addEventListener("click",function(){
+    $("usaha").value=p.usaha;$("kata").value=p.kata;$("kota").value=p.kota;$("target").value=p.target;
+    setStyle(p.gaya);generate(true);
+    $("resTitle").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+  presetsBox.appendChild(b);
+});
+
+/* contoh awal agar halaman langsung hidup */
+$("usaha").value="kedai kopi";$("kata").value="senja, arabika, santai";$("kota").value="Semarang";$("target").value="anak muda";
+generate(false);
+})();
+</script>
+</body>
+</html>
